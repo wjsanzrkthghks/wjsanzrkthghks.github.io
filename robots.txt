@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://wjsanzrkthghks.github.io/sitemap.xml
